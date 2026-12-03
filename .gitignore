@@ -1,0 +1,16 @@
+# AWS installer files
+aws/
+awscliv2.zip
+
+# Generated backup files
+backups/
+restored/
+
+# Log files
+logs/*.log
+
+# Temporary files
+*.tmp
+
+# Python cache
+__pycache__/
